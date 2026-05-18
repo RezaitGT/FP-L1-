@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ScalaCompilerConfiguration">
+    <option name="separateProdTestSources" value="true" />
+    <profile name="sbt 1" modules="alchemy-lab,alchemy-lab-v2_3360,alchemy-lab-v2_3360.main,alchemy-lab-v2_3360.test,alchemy-lab.main,alchemy-lab.test" />
+  </component>
+</project>

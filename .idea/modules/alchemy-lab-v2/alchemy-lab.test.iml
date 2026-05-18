@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module external.linked.project.id="alchemy-lab-v2:test [file:///C:/Users/Rezait/Desktop/alchemy-lab-v2/alchemy-lab-v2/]" external.linked.project.path="C:\Users\Rezait\Desktop\alchemy-lab-v2\alchemy-lab-v2" external.root.project.path="$MODULE_DIR$/../../.." external.system.id="SBT" external.system.module.type="sbtSourceSet" type="JAVA_MODULE" version="4">
+  <component name="DisplayModuleName">
+    <option name="name" value="alchemy-lab.test" />
+  </component>
+  <component name="NewModuleRootManager" LANGUAGE_LEVEL="JDK_26">
+    <output-test url="file://$MODULE_DIR$/../../../target/scala-3.3.1/test-classes" />
+    <exclude-output />
+    <content url="file://$MODULE_DIR$/../../../src/test" />
+    <content url="file://$MODULE_DIR$/../../../target/scala-3.3.1/resource_managed/test" />
+    <content url="file://$MODULE_DIR$/../../../target/scala-3.3.1/src_managed/test" />
+    <orderEntry type="inheritedJdk" />
+    <orderEntry type="sourceFolder" forTests="false" />
+    <orderEntry type="library" name="sbt: scala-sdk-3.3.1" level="project" />
+    <orderEntry type="module" module-name="alchemy-lab.main" />
+    <orderEntry type="library" name="sbt: org.scala-lang:scala3-library_3:3.3.1:jar" level="project" />
+    <orderEntry type="library" name="sbt: org.scala-lang:scala-library:2.13.10:jar" level="project" />
+  </component>
+  <component name="TestModuleProperties" production-module="alchemy-lab.main" />
+</module>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/alchemy-lab-v2/alchemy-lab.iml" filepath="$PROJECT_DIR$/.idea/modules/alchemy-lab-v2/alchemy-lab.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/alchemy-lab-v2/alchemy-lab.alchemy-lab-build.iml" filepath="$PROJECT_DIR$/.idea/modules/alchemy-lab-v2/alchemy-lab.alchemy-lab-build.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/alchemy-lab-v2/alchemy-lab.main.iml" filepath="$PROJECT_DIR$/.idea/modules/alchemy-lab-v2/alchemy-lab.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/alchemy-lab-v2/alchemy-lab.test.iml" filepath="$PROJECT_DIR$/.idea/modules/alchemy-lab-v2/alchemy-lab.test.iml" />
+    </modules>
+  </component>
+</project>
